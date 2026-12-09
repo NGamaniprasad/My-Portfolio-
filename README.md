@@ -2,7 +2,6 @@
 
 A modern, fast, responsive, and recruiter-optimized portfolio website built for a **2024 B.Tech Computer Science and Engineering Graduate & Software Engineer Fresher** specializing in **Java (Spring Boot)** and **Python (Django)** Full-Stack Development.
 
----
 
 ## 🚀 Key Features
 
